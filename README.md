@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-F8E4ED?style=flat-square&amp;logo=python&amp;logoColor=8C4567&amp;color=F8E4ED" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-F8E4ED?style=flat-square&amp;logo=pytorch&amp;logoColor=8C4567&amp;color=F8E4ED" alt="PyTorch">
-  <img src="https://img.shields.io/badge/OpenCV-F8E4ED?style=flat-square&amp;logo=opencv&amp;logoColor=8C4567&amp;color=F8E4ED" alt="OpenCV">
-  <img src="https://img.shields.io/badge/SQL-F8E4ED?style=flat-square&amp;color=F8E4ED" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-985572?style=flat-square&amp;logo=python&amp;logoColor=FFFFFF" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-985572?style=flat-square&amp;logo=pytorch&amp;logoColor=FFFFFF" alt="PyTorch">
+  <img src="https://img.shields.io/badge/OpenCV-985572?style=flat-square&amp;logo=opencv&amp;logoColor=FFFFFF" alt="OpenCV">
+  <img src="https://img.shields.io/badge/SQL-985572?style=flat-square" alt="SQL">
 </p>
 
 <p align="center">
